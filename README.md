@@ -4,7 +4,7 @@
 **Öğrenci No:** 24 LITT 031  
 **Ders:** Veri Analizinde Bilgisayar Programlama 2
 
-🔗 **Canlı Rapor:** https://KULLANICI-ADI.github.io/sigorta-analizi/
+🔗 **Canlı Rapor:** https://Emanetemir.github.io/sigorta-analizi/
 
 > Yukarıdaki URL'yi kendi GitHub kullanıcı adınla değiştir.
 
